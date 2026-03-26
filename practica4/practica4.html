@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>formularios- Michell Ramos-601</title>
+</head>
+<body>
+
+<h1> formularios</h1>
+<h2>por:Michell Ramos - 601</h2>
+
+<p> Los formularios son campos que permiten capturar informacion por parte del usuario que permitira a nuestro sitio interactuar </p>
+<hr>
+<h3>este es un ejemplo de formulario:</h3>
+
+<form>
+<label>Nombre:</label>
+<input type="text" name=" nombre" maxlength="100"  placeholder=" Nombre completo" required> 
+<br>
+<label>Correo Electronico</label>
+<input type="email" name="Correo" placeholder="Escribe correo" required >
+<br>
+
+<label>contraseña</label>
+<input type="password" name="pass" placeholder="minimo 8 carecteres" minlength="8" required>
+<br>
+<label>Fecha de nacimiento</label>
+<input type="date" name="fecha" requiered>
+<br> 
+<label>nacionalidad</label>
+<select>
+	<option selected disabled>selecciona un pais</option>
+	<option>Mexico</option>
+	<option>Estados Unidos</option>
+	<option>España</option>
+	<option>china</option>
+	<option>Hong Kong</option>
+	<option>Rusia</option>
+	<option>Japon</option>
+	<option>peru</option>
+	<option>Argentina</option>
+	<option>Brasil</option>
+	<option>India</option>
+</select>
+<br>
+<label>Escoge tus pasatiempos</label> <br>
+<input type="checkbox" name="Pasatiempos"> Leer <br>
+<input type="checkbox" name="Pasatiempos"> Escuchar musica <br>
+<input type="checkbox" name="Pasatiempos"> ver peliculas <br>
+<input type="checkbox" name="Pasatiempos"> Dormir <br>
+<input type="checkbox" name="Pasatiempos"> Patinar <br>
+<input type="checkbox" name="Pasatiempos"> andar en bicicleta <br>
+<input type="checkbox" name="Pasatiempos">comer <br>
+<br>
+<label>Genero:</label>
+<input type="radio" name="genero">Hombre
+<input type="radio" name="genero">Mujer
+<input type="radio" name="genero">prefiero no decirlo
+<br>
+<label>sube tu fotografia</label>
+<input type="file" name="archivo" required>
+ <br>
+<label>Escribe tu mensaje:</label>
+<br>
+<textarea placeholder="deja tu mensaje"></textarea>
+<br>
+<br>
+<input type="submit" name="boton" value="contacta al 601">
+
+<input type="reset" name="borrar" value="Borrar campos">
+<br>
+
+<a href="../index.html">pagina principal</a>
+
+</form>
+</body>
+</html>
